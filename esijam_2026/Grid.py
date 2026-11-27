@@ -15,6 +15,7 @@ class Grid:
                 for col in range(NUMBER_OF_LAYERS+1):
                     cube = self.cube_dict.get((row, file, col))
                     if cube:
+                        cube.update_state(self)
                         cube.draw()
                     for player in list_of_players:
                         if (row, file, col) == (player.row, player.file, player.col+1):

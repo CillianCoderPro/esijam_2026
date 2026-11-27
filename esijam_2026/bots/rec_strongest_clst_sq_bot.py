@@ -36,6 +36,5 @@ def choose_move(my_position, dict_of_damage_values, others_positions):
         return best_move, best_score
 
     move, _ = best(MY_ROW, MY_FILE, DEPTH)
-    print(move)
 
     return move
